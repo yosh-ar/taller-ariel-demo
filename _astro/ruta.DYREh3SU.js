@@ -1,0 +1,1 @@
+var e=`/taller-ariel-demo/`.replace(/\/+$/,``),t=t=>t.startsWith(`/`)&&!t.startsWith(`//`)?e+t:t,n=t=>e&&t.startsWith(`${e}/`)?t.slice(e.length):t;export{n,t};

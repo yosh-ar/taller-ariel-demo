@@ -1,0 +1,206 @@
+# Taller Ariel
+
+> Taller mecánico en Comapa, Jutiapa, con tienda de repuestos y lubricantes: frenos, suspensión, soldadura, motor, parte eléctrica y diagnóstico para pickup, carro y camión.
+
+## Dónde
+
+- Taller y tienda: Caserío La Tejera, Aldea San José, Comapa, Jutiapa. Aquí se trae el vehículo. También tiene tienda de repuestos y lubricantes.
+- Tienda del centro: Barrio Católico, Comapa, Jutiapa. Repuestos y lubricantes. Para reparar, el vehículo se lleva al taller de La Tejera.
+
+## Trabajos del taller
+
+- [Taller de frenos en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/frenos/): Pastillas, discos, tambores, fricciones, bombas y líquido. Señales: Chilla o rechina al frenar; El pedal se va hasta abajo; Se jala de un lado al frenar; Vibra el timón al frenar.
+- [Suspensión y dirección en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/suspension/): Amortiguadores, rótulas, bujes, terminales, hojas de resorte y cremallera. Señales: Truena en los túmulos; Se va de lado; El timón tiene juego; Rebota de más.
+- [Soldadura de chasis y carrocería en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/soldadura/): Chasis, cama, bómperes, soportes y piezas de lámina. Señales: Algo quedó flojo o quebrado; Se rajó un soporte; La cama o el bómper están dañados.
+- [Reparación de motor en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/motor/): Afinado, empaques, fajas de tiempo, bombas y reparación general. Señales: Le falta fuerza; Sale humo; Gasta aceite; Golpetea o suena raro.
+- [Parte eléctrica y escaneo en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/electrico/): Batería, alternador, arranque, luces y lectura de fallas con escáner (por confirmar). Señales: No arranca o le cuesta; Se prendió una luz en el tablero; Se descarga la batería; Fallan las luces.
+- [Cambio de aceite y lubricación en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/aceite/): Cambio de aceite y filtros, engrase y líquidos. Señales: Ya le toca el cambio; Se prendió la luz del aceite; Gotea por debajo.
+- [Clutch, caja y transmisión en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/transmision/): Clutch, caja, cardán, crucetas y diferencial. Señales: Le cuesta meter los cambios; El clutch patina; Suena al arrancar o al soltar; Vibra en carretera.
+- [Inyección y diésel en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/inyeccion/): Inyectores, bomba de diésel y filtros de combustible. Señales: Le cuesta arrancar en frío; Humo negro; Gasta más combustible.
+- [Radiador y enfriamiento en Comapa, Jutiapa](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/enfriamiento/): Radiador, bomba de agua, termostato, mangueras y ventilador. Señales: Se calienta; Pierde agua; Huele dulce o sale vapor.
+- Citas: https://yosh-ar.github.io/taller-ariel-demo/taller/cita/ (se piden por WhatsApp y el taller las confirma)
+
+## Cómo trabaja el taller
+
+- Revisa el vehículo, explica qué falla y da el precio antes de empezar. El cliente decide si se hace.
+- La pieza sale de su propia tienda de repuestos y lubricantes.
+- Atiende pickup, carro y camión.
+
+## Sistemas del vehículo (guía general)
+
+- [Motor](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/motor/): Quema el combustible y lo convierte en fuerza. El aceite lo mantiene lubricado y le quita calor por dentro.
+- [Radiador y enfriamiento](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/enfriamiento/): La bomba de agua mueve el refrigerante por el motor y el radiador le saca el calor. El termostato decide cuándo abrir el paso.
+- [Batería y parte eléctrica](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/electrico/): La batería da la corriente para arrancar; el alternador la vuelve a cargar con el motor encendido y alimenta luces y tablero.
+- [Clutch y caja](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/transmision/): El clutch une y separa el motor de la caja para poder cambiar; la caja elige la fuerza o la velocidad según la marcha.
+- [Cardán y diferencial](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/transmision/): El cardán lleva la fuerza de la caja a las ruedas traseras; el diferencial deja que cada rueda gire distinto en las curvas.
+- [Frenos](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/frenos/): Al pisar el pedal, el líquido empuja las pastillas contra el disco (o las fricciones contra el tambor) y el roce detiene la rueda.
+- [Suspensión](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/suspension/): Resortes y hojas cargan el peso; los amortiguadores frenan el rebote. Mantienen las llantas pegadas al camino y la carga estable.
+- [Dirección](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/suspension/): Lleva el giro del timón a las ruedas delanteras por la caja o cremallera, las terminales y las rótulas.
+- [Escape](https://yosh-ar.github.io/taller-ariel-demo/taller-ariel-demo/taller/motor/): Saca los gases del motor por debajo del vehículo y baja el ruido con el silenciador.
+
+## Repuestos (muestra; precios de referencia en quetzales)
+
+### Aceites y lubricantes
+- [Aceite Castrol Magnatec 15W-40, 6 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/aceite-castrol-magnatec-15w-40-6-litros/): Q 410.00
+- [Aceite Castrol GTX 20W-50, 5 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/aceite-castrol-gtx-20w-50-5-litros/): Q 315.00
+- [Aceite diésel Castrol CRB Turbomax 15W-40, 5 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/aceite-diesel-castrol-crb-turbomax-15w-40-5-litros/): Q 340.00
+- [Aceite sintético Castrol Edge 0W-20, 5 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/aceite-sintetico-castrol-edge-0w-20-5-litros/): Q 525.00
+- [Aceite de diferencial Castrol Axle 85W-140, 5 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/aceite-de-diferencial-castrol-axle-85w-140-5-litros/): Q 300.00
+- [Aceite de transmisión automática Havoline ATF MD-3, 4 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/aceite-de-transmision-automatica-havoline-atf-md-3-4-litros/): Q 250.00
+- [Aceite Valvoline MaxLife 20W-50, 5 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/aceite-valvoline-maxlife-20w-50-5-litros/): Q 375.00
+- [Líquido de frenos DOT 3, 300 ml](https://yosh-ar.github.io/taller-ariel-demo/tienda/liquido-de-frenos-dot-3-300-ml/): Q 15.00
+- [Lubricante multiusos WD-40, 8 onzas](https://yosh-ar.github.io/taller-ariel-demo/tienda/lubricante-multiusos-wd-40-8-onzas/): Q 45.00
+- [Grasa NTN Heavy Grease, 850 gramos](https://yosh-ar.github.io/taller-ariel-demo/tienda/grasa-ntn-heavy-grease-850-gramos/): Q 140.00
+- [Aceite para moto Motul 3000 4T 20W-50, 1 litro](https://yosh-ar.github.io/taller-ariel-demo/tienda/aceite-para-moto-motul-3000-4t-20w-50-1-litro/): Q 85.00
+
+### Filtros
+- [Filtro de aceite HK J-650](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aceite-hk-j-650/): Q 65.00 · le queda a Toyota Hilux 1985-2005, Toyota Corolla 1969-1983
+- [Filtro de diésel C-818 (elemento)](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-diesel-c-818-elemento/): Q 120.00 · le queda a Toyota Hilux 2017-2025, Toyota Hiace 2000-2025
+- [Filtro de diésel Toyota 23390-0L070](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-diesel-toyota-23390-0l070/): Q 700.00 · le queda a Toyota Hilux 2017-2025, Toyota Hiace 2020-2025
+- [Filtro de aceite Fram PH3600](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aceite-fram-ph3600/): Q 50.00 · le queda a Ford Ranger 1995-2001, Ford Escort 1995-2001
+- [Filtro de aceite Fram PH4967](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aceite-fram-ph4967/): Q 35.00 · le queda a Toyota Yaris 2009, Toyota Corolla, Suzuki Carry 2009
+- [Filtro de aceite Pentius PLBS6076](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aceite-pentius-plbs6076/): Q 90.00 · le queda a Isuzu D-Max 2014
+- [Filtro de aire HK AB399601AB](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aire-hk-ab399601ab/): Q 100.00 · le queda a Mazda BT-50
+- [Filtro de aire Samurai 17801-0L040](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aire-samurai-17801-0l040/): Q 120.00 · le queda a Toyota Hilux 2020
+- [Filtro de aire Yuna CA4830](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aire-yuna-ca4830/): Q 70.00 · le queda a Toyota Pickup 22R 1984-1988
+- [Filtro de aceite Autox 15601-33010](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aceite-autox-15601-33010/): Q 25.00 · le queda a Toyota Pickup 22R 1980-1985, Nissan Hardbody 1983-1990
+- [Filtro de aceite Senfineco OS143](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aceite-senfineco-os143/): Q 25.00 · le queda a Toyota Tacoma
+- [Filtro de gasolina Nitoyo GF61BK](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-gasolina-nitoyo-gf61bk/): Q 15.00 · le queda a Toyota Pickup 22R 1983-1985, Toyota Corolla 1969-1983
+- [Filtro de aire de cabina Autox CF-10285](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aire-de-cabina-autox-cf-10285/): Q 65.00 · le queda a Toyota RAV4, Toyota Corolla
+- [Filtro de aceite Fram PH3614](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aceite-fram-ph3614/): Q 45.00 · le queda a Toyota Hiace 2004-2019, Toyota Tacoma
+- [Filtro de aire Autox 17801-30070](https://yosh-ar.github.io/taller-ariel-demo/tienda/filtro-de-aire-autox-17801-30070/): Q 65.00 · le queda a Toyota Hiace 2010-2019
+
+### Frenos
+- [Pastillas de freno delanteras MF 302](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-delanteras-mf-302/): Q 200.00 · le queda a Mitsubishi L200 1994-2000, Mitsubishi L300
+- [Pastillas de freno delanteras MF 344](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-delanteras-mf-344/): Q 225.00 · le queda a Honda Civic 1996-2011, Honda Accord 1990-2002
+- [Pastillas de freno delanteras MF 562](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-delanteras-mf-562/): Q 250.00 · le queda a Ford Ranger 1995-2002, Ford Explorer 1995-2002
+- [Pastillas de freno delanteras MF 608](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-delanteras-mf-608/): Q 225.00 · le queda a Mazda B2500 1999-2007
+- [Pastillas de freno delanteras MF 623](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-delanteras-mf-623/): Q 200.00 · le queda a Nissan Frontier 2003-2004, Nissan Xterra 2002-2004
+- [Pastillas de freno delanteras MF 803](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-delanteras-mf-803/): Q 325.00 · le queda a Nissan Frontier 2005-2015, Nissan Pathfinder 2005-2007
+- [Pastillas de freno delanteras cerámicas MF 694](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-delanteras-ceramicas-mf-694/): Q 250.00 · le queda a Toyota Corolla 2003-2008, Toyota Matrix 2003-2008
+- [Disco de freno delantero 43512-26190](https://yosh-ar.github.io/taller-ariel-demo/tienda/disco-de-freno-delantero-43512-26190/): Q 300.00 · le queda a Toyota Hiace
+- [Juego de reparación de caliper delantero JC-266](https://yosh-ar.github.io/taller-ariel-demo/tienda/juego-de-reparacion-de-caliper-delantero-jc-266/): Q 85.00 · le queda a Toyota Hilux 1989-1995, Toyota FJ Cruiser 2007-2009
+- [Bomba auxiliar de freno trasera 7/8" SW-T785](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-auxiliar-de-freno-trasera-7-8-sw-t785/): Q 150.00 · le queda a Toyota Pickup 22R 4x4 1985-1994
+- [Pastillas de freno Ultra Parts MF 365](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-ultra-parts-mf-365/): Q 185.00 · le queda a Toyota Land Cruiser 1993-1997, Toyota 4Runner 2003-2020
+- [Pastillas de freno cerámicas Kashima MF 724](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-ceramicas-kashima-mf-724/): Q 350.00 · le queda a Toyota Corolla 2009-2013, Toyota RAV4 2006-2018
+- [Pastillas de freno traseras Ultra Parts MF 657](https://yosh-ar.github.io/taller-ariel-demo/tienda/pastillas-de-freno-traseras-ultra-parts-mf-657/): Q 200.00 · le queda a Hyundai Santa Fe 2001-2006, Hyundai Tucson 2005-2009, Kia Sportage
+- [Fricciones de freno Raybestos 917PG](https://yosh-ar.github.io/taller-ariel-demo/tienda/fricciones-de-freno-raybestos-917pg/): Q 430.00 · le queda a Toyota Yaris
+- [Cable de freno de mano 43200-A, 63 cm](https://yosh-ar.github.io/taller-ariel-demo/tienda/cable-de-freno-de-mano-43200-a-63-cm/): Q 125.00 · le queda a Toyota Pickup 22R 1980-1984
+- [Cable de freno de mano 43201-A, 102 cm](https://yosh-ar.github.io/taller-ariel-demo/tienda/cable-de-freno-de-mano-43201-a-102-cm/): Q 152.00 · le queda a Toyota Pickup 22R 1980-1984
+- [Bomba auxiliar de freno trasera BGF SW-T336](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-auxiliar-de-freno-trasera-bgf-sw-t336/): Q 150.00 · le queda a Toyota Tercel 1985-1995
+- [Bomba auxiliar de freno trasera derecha Kashima 47550-02100](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-auxiliar-de-freno-trasera-derecha-kashima-47550-02100/): Q 125.00 · le queda a Toyota Yaris
+- [Bomba central de freno 7/8" Yokozuna 47201-35541](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-central-de-freno-7-8-yokozuna-47201-35541/): Q 1,050.00 · le queda a Toyota Pickup 22R 1987-1989
+- [Disco de freno Ultra Brake 45251-S7A-N10](https://yosh-ar.github.io/taller-ariel-demo/tienda/disco-de-freno-ultra-brake-45251-s7a-n10/): Q 375.00 · le queda a Honda CR-V 2002-2006
+- [Bomba central de freno 7/8" Seiken SK40131](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-central-de-freno-7-8-seiken-sk40131/): Q 250.00 · le queda a Toyota Pickup 22R 1975-1982
+
+### Suspensión y dirección
+- [Amortiguador trasero Monroe 34803](https://yosh-ar.github.io/taller-ariel-demo/tienda/amortiguador-trasero-monroe-34803/): Q 250.00 · le queda a Toyota Pickup 22R 1983-1994, Toyota Tacoma 1995-2002
+- [Amortiguador delantero Monroe 34953](https://yosh-ar.github.io/taller-ariel-demo/tienda/amortiguador-delantero-monroe-34953/): Q 260.00 · le queda a Toyota Pickup 1994-1995
+- [Rótula superior SB-2721](https://yosh-ar.github.io/taller-ariel-demo/tienda/rotula-superior-sb-2721/): Q 385.00 · le queda a Toyota Pickup 22R 4x4 1987-1995
+- [Rótula inferior derecha SB-3796R](https://yosh-ar.github.io/taller-ariel-demo/tienda/rotula-inferior-derecha-sb-3796r/): Q 550.00 · le queda a Toyota Tacoma 4x4 1995-2000
+- [Rótula superior SB-3881](https://yosh-ar.github.io/taller-ariel-demo/tienda/rotula-superior-sb-3881/): Q 400.00 · le queda a Toyota Hilux 2005-2022
+- [Rótula inferior SB-4672](https://yosh-ar.github.io/taller-ariel-demo/tienda/rotula-inferior-sb-4672/): Q 385.00 · le queda a Nissan Hardbody 4x2 1985-1999
+- [Rótula inferior SB-1522](https://yosh-ar.github.io/taller-ariel-demo/tienda/rotula-inferior-sb-1522/): Q 400.00 · le queda a Mazda B2000 1986-1996, Mazda B2600 1986-1996
+- [Terminal de dirección derecha 45046-39295](https://yosh-ar.github.io/taller-ariel-demo/tienda/terminal-de-direccion-derecha-45046-39295/): Q 185.00 · le queda a Toyota Tacoma 4x4 1995-2002
+- [Bushing de muleta inferior 48061-26050](https://yosh-ar.github.io/taller-ariel-demo/tienda/bushing-de-muleta-inferior-48061-26050/): Q 125.00 · le queda a Toyota Pickup 22R 4x4 1987-1995
+- [Bushing de resorte Terada 90389-14007](https://yosh-ar.github.io/taller-ariel-demo/tienda/bushing-de-resorte-terada-90389-14007/): Q 75.00 · le queda a Toyota Hiace 4x2, Toyota Pickup 22R
+- [Amortiguador trasero Monroe 34828](https://yosh-ar.github.io/taller-ariel-demo/tienda/amortiguador-trasero-monroe-34828/): Q 250.00 · le queda a Toyota Pickup 22R 4x4 1986-1995, Toyota Tacoma 4x4 1995-1997
+- [Amortiguador delantero CIC 344288](https://yosh-ar.github.io/taller-ariel-demo/tienda/amortiguador-delantero-cic-344288/): Q 225.00 · le queda a Toyota 4Runner 1995-2002, Toyota Prado 1996-2002
+- [Rótula inferior 555 SB-3642](https://yosh-ar.github.io/taller-ariel-demo/tienda/rotula-inferior-555-sb-3642/): Q 375.00 · le queda a Toyota Corolla 1999, Toyota RAV4 2001-2005
+- [Cabezal de dirección corto 555 SE-2651](https://yosh-ar.github.io/taller-ariel-demo/tienda/cabezal-de-direccion-corto-555-se-2651/): Q 175.00 · le queda a Toyota Yaris 1999, Toyota Corolla 1984-2000
+- [Rótula inferior 555 SB-6272](https://yosh-ar.github.io/taller-ariel-demo/tienda/rotula-inferior-555-sb-6272/): Q 275.00 · le queda a Honda CR-V 2002-2006
+- [Rótula inferior 555 SB-4562](https://yosh-ar.github.io/taller-ariel-demo/tienda/rotula-inferior-555-sb-4562/): Q 400.00 · le queda a Nissan Hardbody 4x4
+- [Cabezal estabilizador delantero 555 SL-6270R](https://yosh-ar.github.io/taller-ariel-demo/tienda/cabezal-estabilizador-delantero-555-sl-6270r/): Q 185.00 · le queda a Honda CR-V 2002-2006
+- [Amortiguador de dirección CIC KS1011](https://yosh-ar.github.io/taller-ariel-demo/tienda/amortiguador-de-direccion-cic-ks1011/): Q 325.00 · le queda a Toyota Pickup 22R 4x4 1987-1995
+- [Bushing de muleta superior Terada 48632-26010](https://yosh-ar.github.io/taller-ariel-demo/tienda/bushing-de-muleta-superior-terada-48632-26010/): Q 95.00 · le queda a Toyota Pickup 22R 4x4 1987-1995
+- [Cabezal de dirección largo 555 SE-2852](https://yosh-ar.github.io/taller-ariel-demo/tienda/cabezal-de-direccion-largo-555-se-2852/): Q 280.00 · le queda a Toyota Pickup 22R 4x4 1987-1995
+- [Cabezal de dirección izquierdo GSP S070188](https://yosh-ar.github.io/taller-ariel-demo/tienda/cabezal-de-direccion-izquierdo-gsp-s070188/): Q 195.00 · le queda a Honda CR-V 1999-2000
+- [Hule de barra estabilizadora Tenacity 48815-42090](https://yosh-ar.github.io/taller-ariel-demo/tienda/hule-de-barra-estabilizadora-tenacity-48815-42090/): Q 65.00 · le queda a Toyota RAV4 2006-2012
+- [Punta de cremallera 555 SR-3930](https://yosh-ar.github.io/taller-ariel-demo/tienda/punta-de-cremallera-555-sr-3930/): Q 225.00 · le queda a Toyota Corolla 2006-2007
+- [Muleta superior GSP S060503](https://yosh-ar.github.io/taller-ariel-demo/tienda/muleta-superior-gsp-s060503/): Q 350.00 · le queda a Honda CR-V 1999-2000
+- [Punta de cremallera 555 SRK-8060](https://yosh-ar.github.io/taller-ariel-demo/tienda/punta-de-cremallera-555-srk-8060/): Q 250.00 · le queda a Honda CR-V 1998-2000
+
+### Motor y encendido
+- [Bujía NGK BKR5EGP](https://yosh-ar.github.io/taller-ariel-demo/tienda/bujia-ngk-bkr5egp/): Q 50.00 · le queda a Honda Civic 1990-2010, Honda CR-V 1999-2012, Nissan Sentra 1998-2006
+- [Bujía NGK BPR5EGP](https://yosh-ar.github.io/taller-ariel-demo/tienda/bujia-ngk-bpr5egp/): Q 45.00 · le queda a Nissan Pickup 1985-2000, Toyota Pickup 22R 1980-1987
+- [Bujía NGK TR5GP](https://yosh-ar.github.io/taller-ariel-demo/tienda/bujia-ngk-tr5gp/): Q 65.00 · le queda a Ford Ranger 1995-2002
+- [Bobina de encendido BB-2333](https://yosh-ar.github.io/taller-ariel-demo/tienda/bobina-de-encendido-bb-2333/): Q 375.00 · le queda a Toyota RAV4 2002-2008, Toyota Corolla 2009-2010
+- [Bomba de aceite OP7056](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-de-aceite-op7056/): Q 425.00 · le queda a Toyota Pickup 22R 1987-1995
+- [Automático de motor de arranque](https://yosh-ar.github.io/taller-ariel-demo/tienda/automatico-de-motor-de-arranque/): Q 80.00 · le queda a Toyota Pickup 22R 1981-1995, Toyota Tacoma 1995-2006
+- [Bujía NGK BKR5E-11](https://yosh-ar.github.io/taller-ariel-demo/tienda/bujia-ngk-bkr5e-11/): Q 25.00 · le queda a Toyota Yaris, Toyota Tercel
+- [Bujía Champion RC21](https://yosh-ar.github.io/taller-ariel-demo/tienda/bujia-champion-rc21/): Q 25.00 · le queda a Toyota Pickup 22R
+- [Bujía Champion N21](https://yosh-ar.github.io/taller-ariel-demo/tienda/bujia-champion-n21/): Q 25.00 · le queda a Toyota Pickup 22R
+- [Retenedor del frente del motor Payen NJ243](https://yosh-ar.github.io/taller-ariel-demo/tienda/retenedor-del-frente-del-motor-payen-nj243/): Q 60.00 · le queda a Toyota Pickup 22R 1978-1995
+- [Bomba de aceite CIC OP7055](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-de-aceite-cic-op7055/): Q 425.00 · le queda a Toyota Pickup 22R 1979-1983
+- [Tejas centrales 0.75 NDC MS-1405GP](https://yosh-ar.github.io/taller-ariel-demo/tienda/tejas-centrales-0-75-ndc-ms-1405gp/): Q 300.00 · le queda a Toyota Pickup 22R
+- [Alternador Nippon 31100-RTA-023](https://yosh-ar.github.io/taller-ariel-demo/tienda/alternador-nippon-31100-rta-023/): Q 1,500.00 · le queda a Honda CR-V
+- [Tejas de biela 0.50 NDC CB-1133GP](https://yosh-ar.github.io/taller-ariel-demo/tienda/tejas-de-biela-0-50-ndc-cb-1133gp/): Q 150.00 · le queda a Toyota Pickup 22R
+- [Tejas centrales 0.50 NDC TW-1405A](https://yosh-ar.github.io/taller-ariel-demo/tienda/tejas-centrales-0-50-ndc-tw-1405a/): Q 200.00 · le queda a Toyota Pickup 22R
+- [Tejas de biela 0.25 NDC MS-1133GP](https://yosh-ar.github.io/taller-ariel-demo/tienda/tejas-de-biela-0-25-ndc-ms-1133gp/): Q 240.00 · le queda a Toyota Pickup 22R
+- [Juego de anillos NPR SWT10103AV](https://yosh-ar.github.io/taller-ariel-demo/tienda/juego-de-anillos-npr-swt10103av/): Q 300.00 · le queda a Toyota Pickup 22R
+- [Empaque de culata Ajusa 10153900](https://yosh-ar.github.io/taller-ariel-demo/tienda/empaque-de-culata-ajusa-10153900/): Q 725.00 · le queda a Honda CR-V
+- [Faja de tiempo 13568-39016](https://yosh-ar.github.io/taller-ariel-demo/tienda/faja-de-tiempo-13568-39016/): Q 950.00 · le queda a Toyota Hiace
+- [Alternador Nippon 27060-35160](https://yosh-ar.github.io/taller-ariel-demo/tienda/alternador-nippon-27060-35160/): Q 850.00 · le queda a Toyota Pickup 22R
+- [Bulbo de presión de aceite GEN](https://yosh-ar.github.io/taller-ariel-demo/tienda/bulbo-de-presion-de-aceite-gen/): Q 50.00 · le queda a Toyota Pickup 22R
+- [Manguera de admisión de aire Masteriat 17882-62020](https://yosh-ar.github.io/taller-ariel-demo/tienda/manguera-de-admision-de-aire-masteriat-17882-62020/): Q 200.00 · le queda a Toyota 4Runner 2000-2002
+- [Manguera de admisión de aire Masteriat 22231-35030](https://yosh-ar.github.io/taller-ariel-demo/tienda/manguera-de-admision-de-aire-masteriat-22231-35030/): Q 225.00 · le queda a Toyota Pickup 22R 1989-1995
+
+### Embrague y transmisión
+- [Disco de clutch 31250-20132](https://yosh-ar.github.io/taller-ariel-demo/tienda/disco-de-clutch-31250-20132/): Q 210.00 · le queda a Toyota Pickup 22R
+- [Disco de clutch NAD6210](https://yosh-ar.github.io/taller-ariel-demo/tienda/disco-de-clutch-nad6210/): Q 300.00 · le queda a Toyota Hiace 2006-2019
+- [Bomba auxiliar de clutch 13/16" SK40581](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-auxiliar-de-clutch-13-16-sk40581/): Q 75.00 · le queda a Toyota Pickup 22R 1981-1995
+- [Bomba auxiliar de clutch 3/4" SK795A](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-auxiliar-de-clutch-3-4-sk795a/): Q 70.00 · le queda a Nissan Hardbody 1985-1996
+- [Bomba auxiliar de clutch SR-Z317](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-auxiliar-de-clutch-sr-z317/): Q 195.00 · le queda a Mazda B2900
+- [Cruz de cardán GUT-21](https://yosh-ar.github.io/taller-ariel-demo/tienda/cruz-de-cardan-gut-21/): Q 110.00 · le queda a Toyota Pickup 22R 4x4, Toyota Hiace
+- [Bomba central de clutch 5/8" Seiken HSK1791](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-central-de-clutch-5-8-seiken-hsk1791/): Q 85.00 · le queda a Toyota Pickup 22R 1982-1987
+- [Bomba central de clutch BGF 31420-0K012](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-central-de-clutch-bgf-31420-0k012/): Q 450.00 · le queda a Toyota Hilux
+- [Collarín de clutch Namcco 31230-60170](https://yosh-ar.github.io/taller-ariel-demo/tienda/collarin-de-clutch-namcco-31230-60170/): Q 175.00 · le queda a Toyota Hiace
+- [Canasta de clutch Exedy TYC525](https://yosh-ar.github.io/taller-ariel-demo/tienda/canasta-de-clutch-exedy-tyc525/): Q 850.00 · le queda a Toyota Corolla
+- [Disco de clutch Namcco NAD567](https://yosh-ar.github.io/taller-ariel-demo/tienda/disco-de-clutch-namcco-nad567/): Q 225.00 · le queda a Toyota Pickup 22R 1980-1993
+- [Soporte de transmisión Tenacity 37230-35130](https://yosh-ar.github.io/taller-ariel-demo/tienda/soporte-de-transmision-tenacity-37230-35130/): Q 225.00 · le queda a Toyota Hiace, Toyota Tacoma
+- [Collarín de clutch Namcco 31230-35070](https://yosh-ar.github.io/taller-ariel-demo/tienda/collarin-de-clutch-namcco-31230-35070/): Q 150.00 · le queda a Toyota Hilux
+- [Cruz de cardán trasera GMB GUT-29](https://yosh-ar.github.io/taller-ariel-demo/tienda/cruz-de-cardan-trasera-gmb-gut-29/): Q 225.00 · le queda a Toyota Tacoma 4x4 2000-2006
+- [Collarín de clutch MRK BRG-442](https://yosh-ar.github.io/taller-ariel-demo/tienda/collarin-de-clutch-mrk-brg-442/): Q 225.00 · le queda a Toyota RAV4 1998-2000
+- [Soporte de transmisión Ozama 37521-6P026](https://yosh-ar.github.io/taller-ariel-demo/tienda/soporte-de-transmision-ozama-37521-6p026/): Q 250.00 · le queda a Nissan Frontier
+
+### Rodamientos y ejes
+- [Cojinete de rueda delantera 54KWH01](https://yosh-ar.github.io/taller-ariel-demo/tienda/cojinete-de-rueda-delantera-54kwh01/): Q 550.00 · le queda a Toyota Hilux 4x4 2006-2012
+- [Cojinete de rueda trasera 6308](https://yosh-ar.github.io/taller-ariel-demo/tienda/cojinete-de-rueda-trasera-6308/): Q 250.00 · le queda a Toyota Tacoma 1995-2004, Toyota Hilux Vigo 2000-2008
+- [Cojinete de rueda delantera interior JLM104948](https://yosh-ar.github.io/taller-ariel-demo/tienda/cojinete-de-rueda-delantera-interior-jlm104948/): Q 200.00 · le queda a Toyota Pickup 22R 4x4 1987-1995
+- [Cojinete de rueda delantera ZA-54KWH02](https://yosh-ar.github.io/taller-ariel-demo/tienda/cojinete-de-rueda-delantera-za-54kwh02/): Q 950.00 · le queda a Toyota Hiace 2006-2019
+- [Muñón de rueda SIA 43502-0K030](https://yosh-ar.github.io/taller-ariel-demo/tienda/munon-de-rueda-sia-43502-0k030/): Q 600.00 · le queda a Toyota Hilux 4x4 2005-2010
+- [Cojinete piloto NTN 6201LLB](https://yosh-ar.github.io/taller-ariel-demo/tienda/cojinete-piloto-ntn-6201llb/): Q 40.00 · le queda a Toyota Pickup 22R 1980-1995, Toyota Hiace 4x2
+- [Cojinete de rueda trasera Koyo 6308W](https://yosh-ar.github.io/taller-ariel-demo/tienda/cojinete-de-rueda-trasera-koyo-6308w/): Q 385.00 · le queda a Toyota Tacoma 1995-2004
+- [Kit de tuerca y seguro de bufa Tezuka](https://yosh-ar.github.io/taller-ariel-demo/tienda/kit-de-tuerca-y-seguro-de-bufa-tezuka/): Q 175.00 · le queda a Toyota Pickup 22R 4x4 1989-1995
+- [Cojinete de polea del hidráulico Koyo 6204RS](https://yosh-ar.github.io/taller-ariel-demo/tienda/cojinete-de-polea-del-hidraulico-koyo-6204rs/): Q 60.00 · le queda a Toyota Pickup 22R
+- [Bufa con cojinete GSP 9241002](https://yosh-ar.github.io/taller-ariel-demo/tienda/bufa-con-cojinete-gsp-9241002/): Q 500.00 · le queda a Suzuki Vitara 4x4
+- [Bufa delantera MAPC 43502-10030](https://yosh-ar.github.io/taller-ariel-demo/tienda/bufa-delantera-mapc-43502-10030/): Q 275.00 · le queda a Toyota Yaris 1995-2000
+- [Kit de tuerca de rueda trasera Eissler 43521-60011](https://yosh-ar.github.io/taller-ariel-demo/tienda/kit-de-tuerca-de-rueda-trasera-eissler-43521-60011/): Q 50.00 · le queda a Toyota Pickup 22R 4x4 1989-1995
+- [Retenedor de catarina Payen NJ002](https://yosh-ar.github.io/taller-ariel-demo/tienda/retenedor-de-catarina-payen-nj002/): Q 50.00 · le queda a Toyota Pickup 22R 1979-1992
+
+### Enfriamiento
+- [Bomba de agua GWT-145A](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-de-agua-gwt-145a/): Q 550.00 · le queda a Toyota Hiace 2004-2012
+- [Bomba de agua GWT-86A](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-de-agua-gwt-86a/): Q 250.00 · le queda a Toyota Corolla 1996
+- [Radiador 88-164-267](https://yosh-ar.github.io/taller-ariel-demo/tienda/radiador-88-164-267/): Q 1,200.00 · le queda a Honda CR-V 2010-2011
+- [Carcasa de termostato](https://yosh-ar.github.io/taller-ariel-demo/tienda/carcasa-de-termostato/): Q 320.00 · le queda a Mazda 3 2006-2013
+- [Refrigerante para radiador, 1 litro](https://yosh-ar.github.io/taller-ariel-demo/tienda/refrigerante-para-radiador-1-litro/): Q 12.00
+- [Manguera inferior de radiador INR 27306](https://yosh-ar.github.io/taller-ariel-demo/tienda/manguera-inferior-de-radiador-inr-27306/): Q 70.00 · le queda a Toyota Pickup 22R
+- [Bomba de agua GMB GWT-119A](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-de-agua-gmb-gwt-119a/): Q 450.00 · le queda a Toyota RAV4
+- [Bomba de agua GMB GWN-40A](https://yosh-ar.github.io/taller-ariel-demo/tienda/bomba-de-agua-gmb-gwn-40a/): Q 300.00 · le queda a Nissan Hardbody 1985-2000
+- [Termostato Gates 33908](https://yosh-ar.github.io/taller-ariel-demo/tienda/termostato-gates-33908/): Q 285.00 · le queda a Honda Civic
+- [Refrigerante Ebullient, galón de 4.1 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/refrigerante-ebullient-galon-de-4-1-litros/): Q 30.00
+- [Anticongelante y refrigerante Prestone 33 %, galón](https://yosh-ar.github.io/taller-ariel-demo/tienda/anticongelante-y-refrigerante-prestone-33-galon/): Q 100.00
+- [Refrigerante rojo, galón de 4.1 litros](https://yosh-ar.github.io/taller-ariel-demo/tienda/refrigerante-rojo-galon-de-4-1-litros/): Q 35.00
+
+### Luces y carrocería
+- [Media luz izquierda 312-1515L](https://yosh-ar.github.io/taller-ariel-demo/tienda/media-luz-izquierda-312-1515l/): Q 185.00 · le queda a Toyota Tacoma 4x4 1995-1997
+- [Foco sellado H6054](https://yosh-ar.github.io/taller-ariel-demo/tienda/foco-sellado-h6054/): Q 100.00 · le queda a Toyota Pickup 22R 1984-1994
+- [Manecilla exterior izquierda TYD1034](https://yosh-ar.github.io/taller-ariel-demo/tienda/manecilla-exterior-izquierda-tyd1034/): Q 165.00 · le queda a Toyota Tacoma 1995-2002
+- [Manecilla exterior izquierda TY 07-140-056FN](https://yosh-ar.github.io/taller-ariel-demo/tienda/manecilla-exterior-izquierda-ty-07-140-056fn/): Q 150.00 · le queda a Toyota Camry 2002-2012, Toyota RAV4 2002-2013
+- [Tapa de stop trasero Lucid 212-1914R](https://yosh-ar.github.io/taller-ariel-demo/tienda/tapa-de-stop-trasero-lucid-212-1914r/): Q 35.00 · le queda a Toyota Pickup 22R 1985-1988
+- [Manecilla de vidrio TY HS2185](https://yosh-ar.github.io/taller-ariel-demo/tienda/manecilla-de-vidrio-ty-hs2185/): Q 25.00 · le queda a Toyota Hilux 1989-1994
+- [Tapa de stop trasero 212-1945R](https://yosh-ar.github.io/taller-ariel-demo/tienda/tapa-de-stop-trasero-212-1945r/): Q 35.00 · le queda a Toyota Pickup 22R 1989-1995
+- [Manecilla exterior derecha TYD 1005BOR](https://yosh-ar.github.io/taller-ariel-demo/tienda/manecilla-exterior-derecha-tyd-1005bor/): Q 150.00 · le queda a Toyota Pickup 22R 1989-1995
+- [Retrovisor derecho negro Mirror 88-096-054D](https://yosh-ar.github.io/taller-ariel-demo/tienda/retrovisor-derecho-negro-mirror-88-096-054d/): Q 75.00 · le queda a Toyota Pickup 22R 1988-1991
+- [Bompereta izquierda negra TY 41015EL](https://yosh-ar.github.io/taller-ariel-demo/tienda/bompereta-izquierda-negra-ty-41015el/): Q 175.00 · le queda a Toyota Pickup 22R 4x4 1985-1988
+- [Stop trasero derecho CASP 07-120-103CTD](https://yosh-ar.github.io/taller-ariel-demo/tienda/stop-trasero-derecho-casp-07-120-103ctd/): Q 195.00 · le queda a Mitsubishi L200 1987-1994

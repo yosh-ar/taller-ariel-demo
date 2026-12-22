@@ -1,0 +1,1 @@
+function e(e,t){let n=`https://wa.me/${e.replace(/\D/g,``)}`;return t?`${n}?text=${encodeURIComponent(t)}`:n}export{e as t};
